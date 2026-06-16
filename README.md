@@ -265,7 +265,7 @@ This project demonstrates:
 
 ### 👨‍💻 Author
 
-**Saran**
+**Saransh Malik**
 
 Completed as part of the **Tata GenAI Data Analytics Job Simulation**
 
